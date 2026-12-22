@@ -1,7 +1,7 @@
 <h1 align="center">XSecret</h1>
 <h3 align="center">XSecret 是一款 Text | Markdown 加密笔记工具，帮助用户安全地存储和管理笔记</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-V1.0.0 Beta-green?style=flat">
+  <img src="https://img.shields.io/badge/Version-V1.0.1-green?style=flat">
   <img src="https://img.shields.io/github/stars/chasingboy/XSecret?style=flat&labelColor=rgb(41%2C52%2C52)&color=green">
   <img src="https://img.shields.io/github/issues/chasingboy/XSecret">
   <img src="https://img.shields.io/github/downloads/chasingboy/XSecret/total?style=flat&labelColor=rgb(41%2C52%2C52)&color=green">
@@ -35,3 +35,6 @@ mac 打开时提示“系统初始化错误”，执行命令可解决该问题
 ```
 xattr -dr com.apple.quarantine XSecret.app
 ```
+
+## 更新记录
+[+] 2026-12-21【更新】去掉密码强度校验
